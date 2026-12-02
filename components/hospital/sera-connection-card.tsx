@@ -88,7 +88,7 @@ export function SeraConnectionCard({ patientId, patientName, phone }: SeraConnec
   if (isLoading) {
     return (
       <section className="space-y-4 rounded-2xl border bg-card p-5">
-        <h2 className="type-subheading">Koneksi Aplikasi SERA</h2>
+        <h2 className="type-subheading">SERA App Connection</h2>
         <div className="flex items-center gap-2 text-sm text-muted-foreground">
           <Loader2 className="size-4 animate-spin" />
           <span>Checking SERA account status...</span>
@@ -102,7 +102,7 @@ export function SeraConnectionCard({ patientId, patientName, phone }: SeraConnec
   return (
     <section className="space-y-4 rounded-2xl border bg-card p-5">
       <div className="flex items-center justify-between">
-        <h2 className="type-subheading">Koneksi Aplikasi SERA</h2>
+        <h2 className="type-subheading">SERA App Connection</h2>
         {status === "connected" && (
           <Badge className="bg-emerald-500/15 text-emerald-700 hover:bg-emerald-500/20 border-emerald-500/30 gap-1.5 py-1">
             <CheckCircle2 className="size-3.5" />
