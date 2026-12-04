@@ -2,8 +2,8 @@ import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 
 import {
-  HERO_PHOTO_ALT,
-  HERO_PHOTO_ID,
+  // HERO_PHOTO_ALT,
+  // HERO_PHOTO_ID,
   LANDING_FEATURES,
   LANDING_QUESTIONS,
   LANDING_STEPS,
@@ -63,7 +63,14 @@ export function LandingContent() {
             </Button>
           </div>
           <div className="mt-14 aspect-video overflow-hidden rounded-3xl animate-in fade-in zoom-in-95 duration-1000 delay-500 fill-mode-backwards">
-            <LandingPhoto photoId={HERO_PHOTO_ID} alt={HERO_PHOTO_ALT} width={1600} isPriority />
+            {/* <LandingPhoto photoId={HERO_PHOTO_ID} alt={HERO_PHOTO_ALT} width={1600} isPriority /> */}
+            <iframe
+              src="https://drive.google.com/file/d/1HMShY3ILHqbemEg3hPiIJYvQ4qMFl2Ef/preview?autoplay=1"
+              title="Sera clinician overview video"
+              className="h-full w-full border-0"
+              allow="autoplay; fullscreen"
+              allowFullScreen
+            />
           </div>
         </section>
 
